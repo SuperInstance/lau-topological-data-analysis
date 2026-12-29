@@ -6,6 +6,11 @@ license = "MIT"
 repository = "https://github.com/SuperInstance/lau-topological-data-analysis"
 description = "Topological data analysis (TDA) — extracting shape from data via persistent homology, simplicial complexes, and Mapper algorithm"
 
+homepage = "https://github.com/SuperInstance/lau-topological-data-analysis"
+documentation = "https://docs.rs/lau-topological-data-analysis"
+readme = "README.md"
+keywords = ["lau", "topological", "data", "analysis", "mathematics"]
+categories = ["mathematics", "science"]
 [dependencies]
 nalgebra = "0.33"
 serde = { version = "1", features = ["derive"] }
